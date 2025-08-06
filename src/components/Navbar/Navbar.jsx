@@ -7,7 +7,7 @@ const navbar = () => {
     <div className="n-wrapper" id="Navbar">
       {/* left */}
       <div className="n-left">
-        <div className="n-name">SRUJAL</div>
+        <div className="n-name">GAYATRI</div>
         <Toggle />
       </div>
       {/* right */}

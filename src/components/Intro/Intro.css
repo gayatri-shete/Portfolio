@@ -57,6 +57,7 @@
   max-width: auto;
   max-height: auto;
   align-self: flex-end;
+  margin-left: 100px;
 }
 .i-right > * {
   position: absolute;

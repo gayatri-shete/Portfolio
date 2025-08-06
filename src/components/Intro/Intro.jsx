@@ -41,17 +41,12 @@ const Intro = () => {
       <div className="i-left">
         <div className="i-name">
           <span style={{ color: darkMode ? "white" : "" }}>Hey! I am</span>
-          <span>SRUJAL SHETE</span>
+          <span>GAYATRI SHETE</span>
           <span
             className="i-description"
             style={{ color: darkMode ? "#D3D3D3" : "black" }}
           >
-            As a proficient Full-Stack Developer, I specialize in crafting
-            dynamic and responsive user interfaces with React and Next.js. My
-            expertise extends to backend technologies like Node.js and NestJS,
-            as well as databases such as MongoDB. With a strong command of
-            JavaScript and Express.js, I ensure seamless integration and
-            functionality across the entire application stack.
+            As a proficient Full-Stack Developer, I specialize in crafting dynamic and responsive user interfaces with React.js, Angular and Next.js. My expertise extends to backend technologies like .NET Core and ASP.NET Web API, as well as databases such as SQL Server and Oracle. With a strong command of C# and Entity Framework Core, I ensure seamless integration and functionality across the entire application
           </span>
         </div>
         <Link to="contact" smooth={true} spy={true}>
@@ -59,21 +54,21 @@ const Intro = () => {
         </Link>
         <div className="i-icons">
           <a
-            href="https://github.com/srujalshete"
+            href="https://github.com/gayatri-shete"
             target="_blank"
             rel="noopener noreferrer"
           >
             <img src={Github} alt="Github" />
           </a>
           <a
-            href="https://www.linkedin.com/in/srujal-shete"
+            href="https://www.linkedin.com/in/gayatrishete/"
             target="_blank"
             rel="noopener noreferrer"
           >
             <img src={LinkedIn} alt="LinkedIn" />
           </a>
           <a
-            href="https://www.instagram.com/sujalrshete"
+            href="#"
             target="_blank"
             rel="noopener noreferrer"
           >

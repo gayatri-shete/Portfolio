@@ -14,26 +14,26 @@ const videos = [
     img: ecommerce,
     alt: "Ecommerce",
     videoUrl: require("../../img/Ecommmerce.mp4"),
-    codeUrl: "https://github.com/Srujalshete/Netflix-clone-app.git",
+    codeUrl: "#",
   },
   {
     img: musicapp,
     alt: "Music App",
     videoUrl: require("../../img/musicapp.mp4"),
     codeUrl:
-      "https://github.com/Srujalshete/Saloon-Appointment-Booking-Application.git",
+      "#",
   },
   {
     img: hoc,
     alt: "HOC",
     videoUrl: require("../../img/hoc.mp4"),
-    codeUrl: "https://github.com/Srujalshete/ChatWave.git",
+    codeUrl: "#",
   },
   {
     img: ChatWave,
     alt: "ChatWave",
     videoUrl: require("../../img/Sidebar.mp4"),
-    codeUrl: "https://github.com/Srujalshete/Heart-Disease-Prediction-App.git",
+    codeUrl: "#",
   },
 ];
 

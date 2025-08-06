@@ -6,7 +6,7 @@ import Glasses from "../../img/glasses.png";
 import Humble from "../../img/humble.png";
 import { themeContext } from "../../Context";
 import { motion } from "framer-motion";
-import Resume from "./SrujalCV.pdf";
+import Resume from "./GayatriCV.pdf";
 
 const Services = () => {
   // context
@@ -61,7 +61,7 @@ const Services = () => {
             emoji={HeartEmoji}
             heading={"Frontend"}
             detail={
-              "HTML, CSS, JavaScript, React.js/React Native, Bootstrap, Material UI"
+              "HTML, CSS, JS, React.js/React Native, Angular, Tailwind CSS, Bootstrap, Material UI"
             }
             link="https://github.com/thedaviddias/Front-End-Checklist.git"
           />
@@ -75,7 +75,7 @@ const Services = () => {
           <Card
             emoji={Glasses}
             heading={"Backend"}
-            detail={"Node.js, Express.js, Python, Java, C++, API keys"}
+            detail={"Node.js, Express.js, Python, Java, C++, API keys, .NET Core, ASP.NET Web API, C#, Entity Framework Core"}
             link="https://github.com/ishtms/learn-nodejs-hard-way.git"
           />
         </motion.div>
@@ -89,7 +89,7 @@ const Services = () => {
             emoji={Humble}
             heading={"Database"}
             detail={
-              "MySQL, PostgreSQL, MongoDB, SQLite, Firebase Firestore, Amazon DynamoDB"
+              "Oracle, MySQL, PostgreSQL, MongoDB, SQLite, Firebase Firestore, Amazon DynamoDB"
             }
             color="rgba(252, 166, 31, 0.45)"
             link="https://github.com/netdata/netdata.git"

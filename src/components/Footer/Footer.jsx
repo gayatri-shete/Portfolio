@@ -5,17 +5,17 @@ import { UilInstagram, UilLinkedin, UilGithub } from "@iconscout/react-unicons";
 
 const socialLinks = [
   {
-    href: "https://www.instagram.com/sujalrshete/",
+    href: "#",
     icon: <UilInstagram color="white" size={"3rem"} />,
     label: "Instagram",
   },
   {
-    href: "https://www.linkedin.com/in/srujal-shete/",
+    href: "https://www.linkedin.com/in/gayatrishete",
     icon: <UilLinkedin color="white" size={"3rem"} />,
     label: "LinkedIn",
   },
   {
-    href: "https://github.com/srujalshete",
+    href: "https://github.com/gayatri-shete",
     icon: <UilGithub color="white" size={"3rem"} />,
     label: "GitHub",
   },
@@ -28,7 +28,7 @@ const Footer = () => {
       <div className="f-content">
         <div className="icy-blur-stripe">
           <span className="email">
-            <span className="text">srujalshete123@gmail.com</span>
+            <span className="text">gayatri.shete16@gmail.com</span>
           </span>
         </div>
         <div className="f-icons">
